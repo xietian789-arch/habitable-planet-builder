@@ -1,0 +1,21 @@
+# 依赖
+node_modules/
+
+# 构建产物
+dist/
+*.local
+
+# Vercel 部署相关
+.vercel/
+.vercel-tmp/
+
+# 日志与临时文件
+*.log
+.vercel-tmp
+
+# 编辑器与系统
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
